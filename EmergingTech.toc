@@ -1,0 +1,3 @@
+\contentsline {part}{\numberline {I}Memristors in Neuromorphic Computing}{3}{}%
+\contentsline {part}{\numberline {II}Task 2}{5}{}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
