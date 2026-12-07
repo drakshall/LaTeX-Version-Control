@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  7 DEC 2026 18:56
+This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  7 DEC 2026 19:04
  restricted system commands enabled.
 **EmergingTech.tex
 (./EmergingTech.tex
@@ -545,6 +545,23 @@ Overfull \hbox (13.65466pt too wide) in paragraph at lines 30--32
 es re-quired of com-pu-ta-tion. Pre-vi-ously,
  []
 
+
+Overfull \hbox (15.75813pt too wide) in paragraph at lines 30--32
+\TU/lmr/m/n/12 dif-fer-ent func-tional units through plug-boards, and those sys-
+tems that did in-clude in-struc-tion
+ []
+
+
+Overfull \hbox (13.58531pt too wide) in paragraph at lines 30--32
+\TU/lmr/m/n/12 fun-da-men-tal to many cat-e-gories of soft-ware that lie at the foun-da-tion of mod-ern in-for-ma-tion
+ []
+
+
+Overfull \hbox (5.5813pt too wide) in paragraph at lines 30--32
+\TU/lmr/m/n/12 for true cross-hardware com-pat-i-bil-ity with the de-vel-op-ment
+ of in-struc-tion set ar-chi-tec-tures
+ []
+
 [4
 
 ] [5]
@@ -567,7 +584,7 @@ chapter without number
 
 ] (./EmergingTech.aux
 \csl@aux@options{0}{entry-ids={copeland2015, godfrey1993, goldstine1972, patter
-son2018, pawson2022, tracy2021, stuart2018, swade2022, vonneumann1945}}
+son2018, pawson2022, stuart2018, swade2022, tracy2021, vonneumann1945}}
 )
  ***********
 LaTeX2e <2026-06-01>
@@ -578,10 +595,10 @@ L3 programming layer <2026-09-09>
 Here is how much of LuaTeX's memory you used:
  15190 strings out of 475604
  100000,1144653 words of node,token memory allocated
- 526 words of node memory still in use:
-   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 11 attribute, 58 glue_spec
-, 11 attribute_list, 1 write, 7 pdf_action nodes
-   avail lists: 1:2,2:375,3:855,4:33,5:318,6:37,7:6665,8:54,9:222,10:32,11:586
+ 516 words of node memory still in use:
+   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 10 attribute, 58 glue_spec
+, 10 attribute_list, 1 write, 6 pdf_action nodes
+   avail lists: 1:2,2:377,3:855,4:33,5:317,6:38,7:6709,8:54,9:222,10:32,11:592
  37850 multiletter control sequences out of 65536+600000
  33 fonts using 2398943 bytes
  108i,7n,101p,11214b,471s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -590,9 +607,9 @@ Here is how much of LuaTeX's memory you used:
 lm/lmroman12-regular.otf><c:/users/macks/appdata/local/programs/miktex/fonts/ope
 ntype/public/lm/lmroman17-regular.otf><c:/users/macks/appdata/local/programs/mik
 tex/fonts/opentype/public/lm/lmsans10-bold.otf>
-Output written on EmergingTech.pdf (10 pages, 57552 bytes).
+Output written on EmergingTech.pdf (10 pages, 57371 bytes).
 
-PDF statistics: 190 PDF objects out of 1000 (max. 8388607)
+PDF statistics: 189 PDF objects out of 1000 (max. 8388607)
  38 named destinations out of 1000 (max. 1048576)
  113 words of extra memory for PDF output out of 10000 (max. 100000000)
 
