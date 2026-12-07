@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  5 DEC 2026 18:10
+This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  6 DEC 2026 01:58
  restricted system commands enabled.
 **EmergingTech.tex
 (./EmergingTech.tex
@@ -420,6 +420,11 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 )
 \Hy@SectionHShift=\skip66
 )
+(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/hyphenat/hyphenat.sty
+Package: hyphenat 2026/10/12 v2.3d hyphenation utilities
+\langwohyphens=\language2
+LaTeX Info: Redefining \_ on input line 44.
+)
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... none found.
 Class scrreprt Info: loading recommended package `bookmark'.
@@ -429,7 +434,7 @@ Class scrreprt Info: loading recommended package `bookmark'.
 (scrreprt)           `bookmarkpackage=false' before \begin{document} and
 (scrreprt)           you can avoid this message adding:
 (scrreprt)             \usepackage{bookmark}
-(scrreprt)           before \begin{document} on input line 20.
+(scrreprt)           before \begin{document} on input line 21.
 
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/bookmark/bookmark.sty
 Package: bookmark 2026-10-17 v1.33 PDF bookmarks (HO)
@@ -440,37 +445,37 @@ File: bkm-luatex.def 2026-10-17 v1.33 bookmark driver for luaTeX (HO)
 )) (./EmergingTech.aux)
 \openout1 = EmergingTech.aux
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 20.
-LaTeX Font Info:    ... okay on input line 20.
-Package scrbase Info: activating english \abstractname on input line 20.
-Package scrbase Info: activating english \partname on input line 20.
-Package scrbase Info: activating english \chaptername on input line 20.
-Package scrbase Info: activating english \appendixname on input line 20.
-Package scrbase Info: activating english \figurename on input line 20.
-Package scrbase Info: activating english \tablename on input line 20.
-Package scrbase Info: activating english \contentsname on input line 20.
-Package scrbase Info: activating english \listfigurename on input line 20.
-Package scrbase Info: activating english \listtablename on input line 20.
-Package scrbase Info: activating english \bibname on input line 20.
-Package scrbase Info: activating english \indexname on input line 20.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 21.
+LaTeX Font Info:    ... okay on input line 21.
+Package scrbase Info: activating english \abstractname on input line 21.
+Package scrbase Info: activating english \partname on input line 21.
+Package scrbase Info: activating english \chaptername on input line 21.
+Package scrbase Info: activating english \appendixname on input line 21.
+Package scrbase Info: activating english \figurename on input line 21.
+Package scrbase Info: activating english \tablename on input line 21.
+Package scrbase Info: activating english \contentsname on input line 21.
+Package scrbase Info: activating english \listfigurename on input line 21.
+Package scrbase Info: activating english \listtablename on input line 21.
+Package scrbase Info: activating english \bibname on input line 21.
+Package scrbase Info: activating english \indexname on input line 21.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
@@ -493,14 +498,22 @@ ii
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-b
 ase.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+
+(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/grfext/grfext.sty
+Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
+)
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 85.
+Package grfext Info: Graphics extension search list:
+(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPE
+G,.JBIG2,.JB2,.eps]
+(grfext)             \AppendGraphicsExtensions on input line 504.
 
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/00miktex/epstopdf-sys.c
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 20.
+Package hyperref Info: Link coloring OFF on input line 21.
 \g__cctab_next_cctab=\catcodetable15
  [1
 
@@ -533,11 +546,11 @@ chapter without number
 [5
 
 ]
-chapter without number
+part without number
 [6
 
 ]
-part without number
+chapter without number
 [7
 
 ]
@@ -545,14 +558,10 @@ chapter without number
 [8
 
 ]
-chapter without number
-[9
-
-]
 
 Package CSL Warning: The bibliography is empty.
 
-[10
+[9
 
 ] (./EmergingTech.aux)
  ***********
@@ -562,22 +571,22 @@ L3 programming layer <2026-09-09>
 )
 
 Here is how much of LuaTeX's memory you used:
- 15040 strings out of 475604
+ 15116 strings out of 475604
  100000,1144653 words of node,token memory allocated
- 486 words of node memory still in use:
-   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 7 attribute, 58 glue_spec,
- 7 attribute_list, 1 write, 3 pdf_action nodes
-   avail lists: 1:2,2:501,3:272,4:12,5:173,6:56,7:2943,8:1,9:297,10:10,11:248
- 37714 multiletter control sequences out of 65536+600000
+ 456 words of node memory still in use:
+   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 4 attribute, 58 glue_spec,
+ 4 attribute_list, 1 write nodes
+   avail lists: 1:2,2:389,3:198,4:10,5:123,6:44,7:1696,8:1,9:222,10:9,11:116
+ 37786 multiletter control sequences out of 65536+600000
  32 fonts using 2267255 bytes
  108i,7n,101p,11214b,471s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/users/macks/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman12
 -regular.otf><c:/users/macks/appdata/local/programs/miktex/fonts/opentype/public
 /lm/lmroman17-regular.otf><c:/users/macks/appdata/local/programs/miktex/fonts/op
 entype/public/lm/lmsans10-bold.otf>
-Output written on EmergingTech.pdf (10 pages, 43341 bytes).
+Output written on EmergingTech.pdf (9 pages, 35963 bytes).
 
-PDF statistics: 174 PDF objects out of 1000 (max. 8388607)
- 34 named destinations out of 1000 (max. 1048576)
- 153 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 140 PDF objects out of 1000 (max. 8388607)
+ 28 named destinations out of 1000 (max. 1048576)
+ 113 words of extra memory for PDF output out of 10000 (max. 100000000)
 
