@@ -1,15 +1,15 @@
 \contentsline {part}{\nonumberline Task 1 - Analogue Acceleration for Machine Learning}{3}{part*.3}%
 \contentsline {chapter}{\nonumberline In the Shade of the Memory Wall}{4}{chapter*.4}%
-\contentsline {section}{\nonumberline Von Neumann's Bargain}{4}{section*.5}%
-\contentsline {section}{\nonumberline The Memory Wall's Importance in Machine Learning}{4}{section*.6}%
-\contentsline {chapter}{\nonumberline Neuromorphic Computing and Analogue Systems}{5}{chapter*.7}%
-\contentsline {section}{\nonumberline Copying Nature's Homework}{5}{section*.8}%
-\contentsline {section}{\nonumberline Why Memristors?}{5}{section*.9}%
-\contentsline {part}{\nonumberline Task 2 - Science Fiction and Technological Change}{6}{part*.11}%
-\contentsline {chapter}{\nonumberline What Is Science Fiction?}{7}{chapter*.12}%
-\contentsline {section}{\nonumberline Where do we Draw the Line?}{7}{section*.13}%
-\contentsline {section}{\nonumberline How has Understanding Evolved?}{7}{section*.14}%
-\contentsline {chapter}{\nonumberline The Chicken and the Egg}{8}{chapter*.15}%
-\contentsline {section}{\nonumberline The Battleship Arms Race and the Future-Wars of Late Victorian Imagination}{8}{section*.16}%
-\contentsline {section}{\nonumberline Machine learning, Military Technology, and Self-Fulfilling Prophecy}{8}{section*.17}%
+\contentsline {section}{\nonumberline A Faustian Bargain}{4}{section*.5}%
+\contentsline {section}{\nonumberline The Memory Wall's Importance in Machine Learning}{5}{section*.6}%
+\contentsline {chapter}{\nonumberline Neuromorphic Computing and Analogue Systems}{6}{chapter*.7}%
+\contentsline {section}{\nonumberline Copying Nature's Homework}{6}{section*.8}%
+\contentsline {section}{\nonumberline Why Memristors?}{6}{section*.9}%
+\contentsline {part}{\nonumberline Task 2 - Science Fiction and Technological Change}{7}{part*.11}%
+\contentsline {chapter}{\nonumberline What Is Science Fiction?}{8}{chapter*.12}%
+\contentsline {section}{\nonumberline Where do we Draw the Line?}{8}{section*.13}%
+\contentsline {section}{\nonumberline How has Understanding Evolved?}{8}{section*.14}%
+\contentsline {chapter}{\nonumberline The Chicken and the Egg}{9}{chapter*.15}%
+\contentsline {section}{\nonumberline The Battleship Arms Race and the Future-Wars of Late Victorian Imagination}{9}{section*.16}%
+\contentsline {section}{\nonumberline Machine learning, Military Technology, and Self-Fulfilling Prophecy}{9}{section*.17}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

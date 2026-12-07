@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  6 DEC 2026 01:58
+This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  7 DEC 2026 18:56
  restricted system commands enabled.
 **EmergingTech.tex
 (./EmergingTech.tex
@@ -539,18 +539,20 @@ part without number
 
 ]
 chapter without number
+
+Overfull \hbox (13.65466pt too wide) in paragraph at lines 30--32
+\TU/lmr/m/n/12 in-ter-faces that ful-filled the fun-da-men-tal func-tion-al-i-ti
+es re-quired of com-pu-ta-tion. Pre-vi-ously,
+ []
+
 [4
 
-]
+] [5]
 chapter without number
-[5
-
-]
-part without number
 [6
 
 ]
-chapter without number
+part without number
 [7
 
 ]
@@ -558,12 +560,15 @@ chapter without number
 [8
 
 ]
-
-Package CSL Warning: The bibliography is empty.
-
+chapter without number
 [9
 
-] (./EmergingTech.aux)
+] [10
+
+] (./EmergingTech.aux
+\csl@aux@options{0}{entry-ids={copeland2015, godfrey1993, goldstine1972, patter
+son2018, pawson2022, tracy2021, stuart2018, swade2022, vonneumann1945}}
+)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-09-09>
@@ -571,22 +576,23 @@ L3 programming layer <2026-09-09>
 )
 
 Here is how much of LuaTeX's memory you used:
- 15116 strings out of 475604
+ 15190 strings out of 475604
  100000,1144653 words of node,token memory allocated
- 456 words of node memory still in use:
-   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 4 attribute, 58 glue_spec,
- 4 attribute_list, 1 write nodes
-   avail lists: 1:2,2:389,3:198,4:10,5:123,6:44,7:1696,8:1,9:222,10:9,11:116
- 37786 multiletter control sequences out of 65536+600000
- 32 fonts using 2267255 bytes
+ 526 words of node memory still in use:
+   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 11 attribute, 58 glue_spec
+, 11 attribute_list, 1 write, 7 pdf_action nodes
+   avail lists: 1:2,2:375,3:855,4:33,5:318,6:37,7:6665,8:54,9:222,10:32,11:586
+ 37850 multiletter control sequences out of 65536+600000
+ 33 fonts using 2398943 bytes
  108i,7n,101p,11214b,471s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/users/macks/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman12
--regular.otf><c:/users/macks/appdata/local/programs/miktex/fonts/opentype/public
-/lm/lmroman17-regular.otf><c:/users/macks/appdata/local/programs/miktex/fonts/op
-entype/public/lm/lmsans10-bold.otf>
-Output written on EmergingTech.pdf (9 pages, 35963 bytes).
+-italic.otf><c:/users/macks/appdata/local/programs/miktex/fonts/opentype/public/
+lm/lmroman12-regular.otf><c:/users/macks/appdata/local/programs/miktex/fonts/ope
+ntype/public/lm/lmroman17-regular.otf><c:/users/macks/appdata/local/programs/mik
+tex/fonts/opentype/public/lm/lmsans10-bold.otf>
+Output written on EmergingTech.pdf (10 pages, 57552 bytes).
 
-PDF statistics: 140 PDF objects out of 1000 (max. 8388607)
- 28 named destinations out of 1000 (max. 1048576)
+PDF statistics: 190 PDF objects out of 1000 (max. 8388607)
+ 38 named destinations out of 1000 (max. 1048576)
  113 words of extra memory for PDF output out of 10000 (max. 100000000)
 
