@@ -1,0 +1,48 @@
+\contentsline {part}{\numberline {I}Narrative}{5}{}%
+\contentsline {chapter}{\nonumberline Broad Concepts}{6}{}%
+\contentsline {section}{\nonumberline Ludonarrative}{6}{}%
+\contentsline {section}{\nonumberline Themes}{7}{}%
+\contentsline {section}{\nonumberline Stories}{8}{}%
+\contentsline {subsection}{\nonumberline Local}{8}{}%
+\contentsline {subsection}{\nonumberline National}{8}{}%
+\contentsline {subsection}{\nonumberline Events}{8}{}%
+\contentsline {section}{\nonumberline Compromises}{8}{}%
+\contentsline {chapter}{\nonumberline Timeline}{9}{}%
+\contentsline {part}{\numberline {II}Technical}{10}{}%
+\contentsline {chapter}{\nonumberline Big Picture}{11}{}%
+\contentsline {section}{\nonumberline Architecture}{11}{}%
+\contentsline {chapter}{\nonumberline Frontend}{12}{}%
+\contentsline {section}{\nonumberline Camera}{12}{}%
+\contentsline {section}{\nonumberline Backgrounds}{12}{}%
+\contentsline {subsection}{\nonumberline Cosmetic Behaviours}{13}{}%
+\contentsline {subsection}{\nonumberline Lighting}{13}{}%
+\contentsline {subsection}{\nonumberline Maps}{13}{}%
+\contentsline {section}{\nonumberline Floating UI}{13}{}%
+\contentsline {subsection}{\nonumberline Topbar}{13}{}%
+\contentsline {subsubsection}{\nonumberline Clock}{13}{}%
+\contentsline {subsubsection}{\nonumberline Widgets}{13}{}%
+\contentsline {subsection}{\nonumberline Window System}{14}{}%
+\contentsline {subsubsection}{\nonumberline Ledger}{14}{}%
+\contentsline {subsubsection}{\nonumberline Buildings}{14}{}%
+\contentsline {chapter}{\nonumberline Backend}{15}{}%
+\contentsline {section}{\nonumberline Simulation}{15}{}%
+\contentsline {subsection}{\nonumberline Clock}{15}{}%
+\contentsline {part}{\numberline {III}Visuals}{16}{}%
+\contentsline {chapter}{\nonumberline Rich Backgrounds}{18}{}%
+\contentsline {section}{\nonumberline Background Images}{18}{}%
+\contentsline {subsection}{\nonumberline Background States}{18}{}%
+\contentsline {subsection}{\nonumberline Background Buttons}{18}{}%
+\contentsline {section}{\nonumberline Sprites}{18}{}%
+\contentsline {chapter}{\nonumberline Floating UI}{19}{}%
+\contentsline {section}{\nonumberline General Style}{19}{}%
+\contentsline {subsection}{\nonumberline Fonts}{19}{}%
+\contentsline {section}{\nonumberline Portraits}{19}{}%
+\contentsline {section}{\nonumberline Building Interiors}{19}{}%
+\contentsline {section}{\nonumberline Events}{19}{}%
+\contentsline {subsection}{\nonumberline Mail}{19}{}%
+\contentsline {subsection}{\nonumberline Popups}{19}{}%
+\contentsline {section}{\nonumberline Ledger}{19}{}%
+\contentsline {part}{\numberline {IV}References}{20}{}%
+\contentsline {chapter}{\nonumberline Images}{21}{}%
+\contentsline {chapter}{\nonumberline Bibliography}{22}{}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

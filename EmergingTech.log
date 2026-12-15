@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  7 DEC 2026 20:14
+This is LuaHBTeX, Version 1.25.7 (MiKTeX 26.5) (format=lualatex 2026.12.4)  12 DEC 2026 00:24
  restricted system commands enabled.
 **EmergingTech.tex
 (./EmergingTech.tex
@@ -184,7 +184,9 @@ Package tocbasic Info: omitting babel extension for `lot'
 \c@table=\count283
 Class scrreprt Info: Redefining `\numberline' on input line 7409.
 \bibindent=\dimen149
-) (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption.sty
+)
+\docparindent=\skip66
+ (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
 Package tocbasic Info: Loading of class-dependent code for package caption3
@@ -225,30 +227,6 @@ File: luatex.def 2025/09/29 v1.2f Graphics/color driver for luatex
 \Gin@req@height=\dimen158
 \Gin@req@width=\dimen159
 )
-(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.sty
-Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
-
-(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/etoolbox/etoolbox.sty
-Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count286
-)
-\csq@reset=\count287
-\csq@gtype=\count288
-\csq@glevel=\count289
-\csq@qlevel=\count290
-\csq@maxlvl=\count291
-\csq@tshold=\count292
-\csq@ltx@everypar=\toks18
-
-(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.def
-File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
-)
-Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
-Package csquotes Info: ... configuration file loaded successfully.
-
-(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.cfg
-File: csquotes.cfg 
-))
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/citation-style-language
 /citation-style-language.sty
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/expl3.sty
@@ -257,7 +235,7 @@ Package: expl3 2026-09-09 L3 programming layer (loader)
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/l3backend-luat
 ex.def
 File: l3backend-luatex.def 2026-09-09 L3 backend support: PDF output (LuaTeX)
-\l__color_backend_stack_int=\count293
+\l__color_backend_stack_int=\count286
 Inserting `l3color' in `luaotfload.parse_color'.))
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/l3packages/xparse/xpars
 e.sty
@@ -277,20 +255,20 @@ Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 /citation-style-language-data.sty)
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/citation-style-language
 /citation-style-language-cite.sty
-\l__csl_citation_count_int=\count294
-\g__csl_pseudo_note_index_int=\count295
+\l__csl_citation_count_int=\count287
+\g__csl_pseudo_note_index_int=\count288
 )
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/citation-style-language
 /citation-style-language-bib.sty
-\g__csl_bib_list_index_int=\count296
+\g__csl_bib_list_index_int=\count289
 \l__csl_bib_hang_dim=\dimen161
-\g__csl_ref_section_index_int=\count297
-\g__csl_max_ref_section_index_int=\count298
-\l__csl_url_big_break_penalty_int=\count299
-\l__csl_url_break_penalty_int=\count300
-\l__csl_url_num_penalty_int=\count301
-\l__csl_url_uc_penalty_int=\count302
-\l__csl_url_lc_penalty_int=\count303
+\g__csl_ref_section_index_int=\count290
+\g__csl_max_ref_section_index_int=\count291
+\l__csl_url_big_break_penalty_int=\count292
+\l__csl_url_break_penalty_int=\count293
+\l__csl_url_num_penalty_int=\count294
+\l__csl_url_uc_penalty_int=\count295
+\l__csl_url_lc_penalty_int=\count296
 \l__csl_url_big_muskip=\muskip18
 \l__csl_url_num_muskip=\muskip19
 \l__csl_url_uc_muskip=\muskip20
@@ -298,7 +276,31 @@ Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/citation-style-language
 /citation-style-language-compatible.sty))
-(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hyperref.sty
+(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.sty
+Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
+
+(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/etoolbox/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count297
+)
+\csq@reset=\count298
+\csq@gtype=\count299
+\csq@glevel=\count300
+\csq@qlevel=\count301
+\csq@maxlvl=\count302
+\csq@tshold=\count303
+\csq@ltx@everypar=\toks18
+
+(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.def
+File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+
+(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/csquotes/csquotes.cfg
+File: csquotes.cfg 
+)) (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/hyperref/hyperref.st
+y
 Package: hyperref 2026-10-09 v7.01s Hypertext links for LaTeX
 
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/generic/iftex/iftex.sty
@@ -418,12 +420,15 @@ Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 )
-\Hy@SectionHShift=\skip66
+\Hy@SectionHShift=\skip67
 )
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/hyphenat/hyphenat.sty
 Package: hyphenat 2026/10/12 v2.3d hyphenation utilities
 \langwohyphens=\language2
 LaTeX Info: Redefining \_ on input line 44.
+)
+(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/xpatch/xpatch.sty
+Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
 )
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... none found.
@@ -434,7 +439,7 @@ Class scrreprt Info: loading recommended package `bookmark'.
 (scrreprt)           `bookmarkpackage=false' before \begin{document} and
 (scrreprt)           you can avoid this message adding:
 (scrreprt)             \usepackage{bookmark}
-(scrreprt)           before \begin{document} on input line 21.
+(scrreprt)           before \begin{document} on input line 40.
 
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/bookmark/bookmark.sty
 Package: bookmark 2026-10-17 v1.33 PDF bookmarks (HO)
@@ -445,37 +450,37 @@ File: bkm-luatex.def 2026-10-17 v1.33 bookmark driver for luaTeX (HO)
 )) (./EmergingTech.aux)
 \openout1 = EmergingTech.aux
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 21.
-LaTeX Font Info:    ... okay on input line 21.
-Package scrbase Info: activating english \abstractname on input line 21.
-Package scrbase Info: activating english \partname on input line 21.
-Package scrbase Info: activating english \chaptername on input line 21.
-Package scrbase Info: activating english \appendixname on input line 21.
-Package scrbase Info: activating english \figurename on input line 21.
-Package scrbase Info: activating english \tablename on input line 21.
-Package scrbase Info: activating english \contentsname on input line 21.
-Package scrbase Info: activating english \listfigurename on input line 21.
-Package scrbase Info: activating english \listtablename on input line 21.
-Package scrbase Info: activating english \bibname on input line 21.
-Package scrbase Info: activating english \indexname on input line 21.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 40.
+LaTeX Font Info:    ... okay on input line 40.
+Package scrbase Info: activating english \abstractname on input line 40.
+Package scrbase Info: activating english \partname on input line 40.
+Package scrbase Info: activating english \chaptername on input line 40.
+Package scrbase Info: activating english \appendixname on input line 40.
+Package scrbase Info: activating english \figurename on input line 40.
+Package scrbase Info: activating english \tablename on input line 40.
+Package scrbase Info: activating english \contentsname on input line 40.
+Package scrbase Info: activating english \listfigurename on input line 40.
+Package scrbase Info: activating english \listtablename on input line 40.
+Package scrbase Info: activating english \bibname on input line 40.
+Package scrbase Info: activating english \indexname on input line 40.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
@@ -498,22 +503,14 @@ ii
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-b
 ase.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-
-(C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/grfext/grfext.sty
-Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
-)
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 85.
-Package grfext Info: Graphics extension search list:
-(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPE
-G,.JBIG2,.JB2,.eps]
-(grfext)             \AppendGraphicsExtensions on input line 504.
 
 (C:/Users/macks/AppData/Local/Programs/MiKTeX/tex/latex/00miktex/epstopdf-sys.c
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-Package hyperref Info: Link coloring OFF on input line 21.
+Package hyperref Info: Link coloring OFF on input line 40.
 \g__cctab_next_cctab=\catcodetable15
  [1
 
@@ -522,11 +519,11 @@ Package hyperref Info: Link coloring OFF on input line 21.
 {C:/Users/macks/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
 (./EmergingTech.toc
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <12> on input line 3.
+(Font)              <12> on input line 2.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 3.
+(Font)              <8> on input line 2.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 3.
+(Font)              <6> on input line 2.
 )
 \tf@toc=\write3
 
@@ -538,73 +535,137 @@ part without number
 [3
 
 ]
-chapter without number
+<ImageRefs/KuhnCycle_WithDescrptions.png, id=69, 1591.44562pt x 828.09375pt>
+File: ImageRefs/KuhnCycle_WithDescrptions.png Graphic file (type png)
+<use ImageRefs/KuhnCycle_WithDescrptions.png>
+Package luatex.def Info: ImageRefs/KuhnCycle_WithDescrptions.png  used on input
+ line 51.
+(luatex.def)             Requested size: 403.31511pt x 209.85332pt.
+<ImageRefs/skyraider.jpg, id=77, 1284.8pt x 914.41624pt>
+File: ImageRefs/skyraider.jpg Graphic file (type jpg)
+<use ImageRefs/skyraider.jpg>
+Package luatex.def Info: ImageRefs/skyraider.jpg  used on input line 64.
+(luatex.def)             Requested size: 403.31511pt x 287.03804pt.
 
-Overfull \hbox (0.38614pt too wide) in paragraph at lines 30--32
-\TU/lmr/m/n/12 that pro-grams could be writ-ten with, in the E.N.I.A.C.’s (Ele
-c-tronic Nu-mer-i-cal In-te-gra-tor
+Underfull \hbox (badness 1072) in paragraph at lines 55--68
+\TU/lmr/m/n/12 Such anoma-lies ex-ist along-side the con-ven-tional Kuh-nian ano
+maly in a lay-ered
  []
 
+[4<./ImageRefs/KuhnCycle_WithDescrptions.png>] [5<./ImageRefs/skyraider.jpg>]
+chapter 1.
+<ImageRefs/HarvardMark1Tape.jpg, id=106, 2208.25pt x 1706.375pt>
+File: ImageRefs/HarvardMark1Tape.jpg Graphic file (type jpg)
+<use ImageRefs/HarvardMark1Tape.jpg>
+Package luatex.def Info: ImageRefs/HarvardMark1Tape.jpg  used on input line 76.
 
-Overfull \hbox (3.22214pt too wide) in paragraph at lines 30--32
-\TU/lmr/m/n/12 nu-mer-i-cal data and sym-bolic arith-metic, the sys-tem also mad
-e use of an elec-trome-chan-i-cal
- []
-
-
-Overfull \hbox (33.78935pt too wide) in paragraph at lines 30--32
-\TU/lmr/m/n/12 of per-form-ing prac-ti-cally any valid com-pu-ta-tion au-to-mat-
-i-cally with-out phys-i-cal re-con-fig-u-ra-tion,
- []
-
-[4
-
-] [5]
-chapter without number
+(luatex.def)             Requested size: 403.31511pt x 311.63867pt.
 [6
 
 ]
+<ImageRefs/babbagewheels.jpg, id=129, 2208.25pt x 1706.375pt>
+File: ImageRefs/babbagewheels.jpg Graphic file (type jpg)
+<use ImageRefs/babbagewheels.jpg>
+Package luatex.def Info: ImageRefs/babbagewheels.jpg  used on input line 90.
+(luatex.def)             Requested size: 403.31511pt x 311.63867pt.
+
+Overfull \hbox (12.0pt too wide) in paragraph at lines 83--94
+[][] 
+ []
+
+[7<./ImageRefs/HarvardMark1Tape.jpg>]
+Overfull \vbox (24.17667pt too high) has occurred while \output is active []
+
+
+[8<./ImageRefs/babbagewheels.jpg>]
+Overfull \hbox (12.0pt too wide) in paragraph at lines 97--102
+[][] 
+ []
+
+[9] [10]
+chapter 2.
+
+Overfull \hbox (12.0pt too wide) in paragraph at lines 111--115
+[][] 
+ []
+
+[11
+
+]
+<ImageRefs/HBMDRAMannotated.png, id=220, 886.81313pt x 323.70938pt>
+File: ImageRefs/HBMDRAMannotated.png Graphic file (type png)
+<use ImageRefs/HBMDRAMannotated.png>
+Package luatex.def Info: ImageRefs/HBMDRAMannotated.png  used on input line 122
+.
+(luatex.def)             Requested size: 403.31511pt x 147.22379pt.
+ [12] [13<./ImageRefs/HBMDRAMannotated.png>] [14] [15]
+<ImageRefs/RERAM.png, id=253, 748.29562pt x 528.47438pt>
+File: ImageRefs/RERAM.png Graphic file (type png)
+<use ImageRefs/RERAM.png>
+Package luatex.def Info: ImageRefs/RERAM.png  used on input line 139.
+(luatex.def)             Requested size: 403.31511pt x 284.83969pt.
+ [16<./ImageRefs/RERAM.png>] [17] [18]
 part without number
-[7
+[19
 
 ]
-chapter without number
-[8
+chapter 3.
+[20
 
 ]
-chapter without number
-[9
+Underfull \hbox (badness 2376) in paragraph at lines 175--175
+[]\TU/lmr/m/n/12 Asanovic, K. \TU/lmr/m/it/12 et al. \TU/lmr/m/n/12 (2009) “A view of the par-al-lel com-put-ing land-scape,
+”
+ []
 
-] [10
 
-] (./EmergingTech.aux
-\csl@aux@options{0}{entry-ids={copeland2015, godfrey1993, goldstine1972, patter
-son2018, pawson2022, stuart2018, swade2022, tracy2021, vonneumann1945}}
+Underfull \hbox (badness 4193) in paragraph at lines 175--175
+[]\TU/lmr/m/n/12 Asi-fuz-za-man, K. \TU/lmr/m/it/12 et al. \TU/lmr/m/n/12 (2026)
+ “A Sur-vey on the Ex-pand-ing Scope and
+ []
+
+[21
+
+] [22] [23] [24] (./EmergingTech.aux
+\csl@aux@options{0}{entry-ids={1946, asanovic2009, asianometry2026, asifuzzaman
+2026, babbage1837, backus1978, burks1982, capra2020, constantii1973, copeland20
+15, dosi1982, yahoofinance, godfrey1993, goldstine1972, google, haigh2014, jaja
+1992, khanna2025, kuhn1970, lee2016, liptay1968, mutlu2020a, mutlu2025, patters
+on1997, pawson2022, schmidt2018, stuart2018, sutter2005freelunch, swade2022, th
+i2026, thwink.org2014, turley2020, tyagi2024, vonneumann1945, wang2012, warden2
+015, wikipedia2026b, wikipedia2026a, wikipedia2026, wulf1995, xu2025}}
 )
  ***********
 LaTeX2e <2026-06-01>
-L3 programming layer <2026-09-09>
+L3 programming layer <2020/03/25>
  ***********
 )
 
 Here is how much of LuaTeX's memory you used:
- 15190 strings out of 475604
+ 15427 strings out of 475604
  100000,1144653 words of node,token memory allocated
- 526 words of node memory still in use:
-   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 11 attribute, 58 glue_spec
-, 11 attribute_list, 1 write, 7 pdf_action nodes
-   avail lists: 1:2,2:375,3:855,4:33,5:321,6:37,7:6821,8:54,9:222,10:32,11:598
- 37850 multiletter control sequences out of 65536+600000
+ 821 words of node memory still in use:
+   3 hlist, 1 vlist, 1 rule, 2 glue, 3 kern, 1 glyph, 39 attribute, 61 glue_spec
+, 39 attribute_list, 1 write, 35 pdf_action nodes
+   avail lists: 1:4,2:506,3:1367,4:26,5:483,6:30,7:10416,8:91,9:335,10:25,11:899
+,12:1
+ 38010 multiletter control sequences out of 65536+600000
  33 fonts using 2398943 bytes
- 108i,7n,101p,11214b,471s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,8n,101p,11237b,639s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/users/macks/appdata/local/programs/miktex/fonts/opentype/public/lm/lmroman12
 -italic.otf><c:/users/macks/appdata/local/programs/miktex/fonts/opentype/public/
 lm/lmroman12-regular.otf><c:/users/macks/appdata/local/programs/miktex/fonts/ope
 ntype/public/lm/lmroman17-regular.otf><c:/users/macks/appdata/local/programs/mik
-tex/fonts/opentype/public/lm/lmsans10-bold.otf>
-Output written on EmergingTech.pdf (10 pages, 57764 bytes).
+tex/fonts/opentype/public/lm/lmsans10-bold.otf><C:/Users/macks/AppData/Local/Pro
+grams/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/macks/AppData/L
+ocal/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/macks/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/
+macks/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:
+/Users/macks/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.p
+fb>
+Output written on EmergingTech.pdf (24 pages, 1715273 bytes).
 
-PDF statistics: 191 PDF objects out of 1000 (max. 8388607)
- 38 named destinations out of 1000 (max. 1048576)
- 113 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 483 PDF objects out of 1000 (max. 8388607)
+ 97 named destinations out of 1000 (max. 1048576)
+ 169 words of extra memory for PDF output out of 10000 (max. 100000000)
 
